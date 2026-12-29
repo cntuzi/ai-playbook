@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="1004" viewBox="0 0 880 1004"
+     role="img" aria-labelledby="title description" lang="zh-CN">
+  <title id="title">个人超级大脑的整体架构</title>
+  <desc id="description">我确定方向，全局决策与指挥同时调用认知与知识、能力与经验两类积累。
+  Agent 在甲公司、乙公司、个人成长和家庭生活各自的授权内组织执行。Spec 用于甲公司的研发交付。
+  结果与证据回到两类积累，条件变化时重新取舍。</desc>
+  <defs>
+    <style>
+      text {
+        font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", "Source Han Sans SC", sans-serif;
+        text-anchor: middle;
+        fill: #f2f6fc;
+        font-size: 21px;
+      }
+      .heading { font-size: 26px; font-weight: 600; }
+      .detail { font-size: 20px; fill: #d3deed; }
+      .note { font-size: 18px; fill: #b5c6db; }
+      .tip { fill: #b9cbe0; }
+      .flow, .return { fill: none; stroke: #b9cbe0; stroke-width: 2; stroke-linejoin: round; }
+      .return { stroke: #91a6bf; stroke-dasharray: 6 6; }
+      .panel { fill: #192739; stroke: #546984; stroke-width: 1.5; }
+    </style>
+  </defs>
+
+  <rect width="880" height="1004" rx="20" fill="#101926"/>
+
+  <g id="self">
+    <path d="M336 46 H400 M480 46 H544" stroke="#f2cb8d" stroke-width="1.5"/>
+    <text x="440" y="58" style="font-size:35px; font-weight:600; fill:#ffdb9e">我</text>
+    <text x="440" y="94">价值观 · 人生方向 · 意志</text>
+    <path class="flow" d="M440 108 V127"/>
+    <path class="tip" d="M433 126 h14 l-7 12 Z"/>
+  </g>
+
+  <g id="decision">
+    <rect class="panel" x="204" y="140" width="472" height="162" rx="16"/>
+    <text x="440" y="181" class="heading">全局决策与指挥</text>
+    <text x="440" y="218" class="detail">目标 · 承诺 · 优先级</text>
+    <text x="440" y="249" class="detail">资源 · 权限 · 取舍</text>
+    <text x="440" y="280" class="detail">规划 · 调度 · 监督</text>
+    <path class="flow" d="M440 302 V329 M242 345 V329 H638 V345"/>
+    <path class="tip" d="M235 344 h14 l-7 12 Z M631 344 h14 l-7 12 Z"/>
+  </g>
+
+  <g id="knowledge" transform="translate(70 358)">
+    <rect width="344" height="228" rx="16" fill="#142c46" stroke="#528bc0" stroke-width="1.5"/>
+    <text x="172" y="45" class="heading" style="fill:#94cdff">认知与知识积累</text>
+    <text x="172" y="88">事实与关系</text>
+    <text x="172" y="121">历史与判断</text>
+    <text x="172" y="154">证据与修正</text>
+    <path d="M34 175 H310" stroke="#365b7e"/>
+    <text x="172" y="207" class="detail" style="fill:#94cdff">借鉴 GBrain 的思路</text>
+  </g>
+  <g id="capability" transform="translate(466 358)">
+    <rect width="344" height="228" rx="16" fill="#112f32" stroke="#418f86" stroke-width="1.5"/>
+    <text x="172" y="45" class="heading" style="fill:#80e4cc">能力与经验积累</text>
+    <text x="172" y="88">Skills</text>
+    <text x="172" y="121">方法与经验</text>
+    <text x="172" y="154">执行与反馈</text>
+    <path d="M34 175 H310" stroke="#30615f"/>
+    <text x="172" y="207" class="detail" style="fill:#80e4cc">拟用 OpenViking</text>
+  </g>
+
+  <g id="execution">
+    <path class="flow" d="M242 586 V614 H638 V586 M440 614 V629"/>
+    <path class="tip" d="M433 628 h14 l-7 12 Z"/>
+    <rect class="panel" x="212" y="642" width="456" height="98" rx="16"/>
+    <text x="440" y="684" class="heading">Agent 组织与执行</text>
+    <text x="440" y="719" class="detail">派发 · 接单 · 跟进 · 验收</text>
+    <path class="flow" d="M440 740 V768 M143 785 V768 H737 V785 M341 768 V785 M539 768 V785"/>
+    <path class="tip" d="M136 784 h14 l-7 12 Z M334 784 h14 l-7 12 Z M532 784 h14 l-7 12 Z M730 784 h14 l-7 12 Z"/>
+  </g>
+
+  <g id="contexts">
+    <rect class="panel" x="44" y="798" width="792" height="108" rx="16"/>
+    <path d="M242 817 V887 M440 817 V887 M638 817 V887" stroke="#48627e" stroke-width="1.5"/>
+    <g font-weight="600">
+      <text x="143" y="841">甲公司</text>
+      <text x="341" y="841">乙公司</text>
+      <text x="539" y="841">个人成长</text>
+      <text x="737" y="841">家庭生活</text>
+    </g>
+    <g>
+      <text x="143" y="880" class="detail">研发交付</text>
+      <text x="341" y="880" class="detail">商业经营</text>
+      <text x="539" y="880" class="detail">学习研究</text>
+      <text x="737" y="880" class="detail">个人事务</text>
+    </g>
+    <path class="flow" d="M143 906 V925"/>
+    <path class="tip" d="M136 924 h14 l-7 12 Z"/>
+    <rect class="panel" x="87" y="938" width="112" height="44" rx="9"/>
+    <text x="143" y="967">Spec</text>
+  </g>
+
+  <g id="feedback">
+    <path class="return" d="M44 852 H21 V472 H57 M836 852 H859 V221 H689 M859 472 H823"/>
+    <path class="tip" d="M56 465 v14 l12 -7 Z M690 214 v14 l-12 -7 Z M824 465 v14 l-12 -7 Z"/>
+    <text x="764" y="206" class="note">重新取舍</text>
+    <path class="flow" d="M361 959 H407"/>
+    <path class="tip" d="M406 952 v14 l12 -7 Z"/>
+    <text x="479" y="965" class="note">组织行动</text>
+    <path class="return" d="M594 959 H640"/>
+    <path class="tip" d="M639 952 v14 l12 -7 Z"/>
+    <text x="730" y="965" class="note">反馈与修正</text>
+  </g>
+</svg>
