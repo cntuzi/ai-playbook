@@ -57,6 +57,7 @@ ramblings/
 - [个人外脑（四）｜GBrain 与 OpenViking 的读写分工](./04-讨论稿/超级知识库与智能运行层.md) 用 GBrain 和 OpenViking 从两个维度保存知识，讨论不同 Agent 怎样共用一套规则，分开写入、按需联合读取。[查看架构图](./04-讨论稿/assets/agent-brain-runtime.svg)
 - [个人外脑（五）｜主动联想与判断修正](./04-讨论稿/其实我是在做一个外脑.md) 当我没想到要查时，外脑能否主动想起相关经验，让今天的新事实接上几个月前没想完的问题？[查看架构图](./04-讨论稿/assets/external-brain.svg)
 - [个人外脑（六）｜Persona 实现评审与日常使用验收](./04-讨论稿/Persona实现评审与日常使用验收.md) 从一次换工作目录就接不上讨论的经历出发，检验知识积累、主动联想、交接和判断修正，记录五个反例与十项日常验收结果。
+- [个人外脑（七）｜Persona 重构后的第二次评审](./04-讨论稿/Persona重构后的第二次评审.md) 换目录已经能接上旧问题。用六个新反例和两次跨项目实验，检查本人纠正、方法失效和交接后的责任能否影响下一次判断。
 - [业务模型之外的组织实现与环境扩展](./04-讨论稿/业务模型之外的组织实现与环境扩展.md)：Organization、Realization、Ecosystem 等关联模型的边界草案。
 - [AI Native 生产系统讨论稿](<./04-讨论稿/AI Native生产系统讨论稿.md>)：从状态、上下文、Spec、Agent、Evidence、Evaluation 和 Memory 等角度讨论 AI Native 生产系统。
 - [Business-Realization 与 Org-Infra 边界](./04-讨论稿/Business-Realization与Org-Infra边界.md)：业务实现与组织运行底座的边界讨论。

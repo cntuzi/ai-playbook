@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="462" viewBox="0 0 880 462"
+     role="img" aria-labelledby="title desc" lang="zh-CN">
+  <title id="title">个人知识库和当前责任范围</title>
+  <desc id="desc">我日常使用的 Agent 共享 Brain Skill。个人知识库随本人使用，有独立项目绑定时还可以使用当前项目的资料。图示为接入关系，不代表四个宿主均已通过对话验证。</desc>
+  <defs>
+    <style>
+      text { font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
+             font-size: 22px; text-anchor: middle; fill: #f0f5fc; }
+      .line { fill: none; stroke: #93a9c6; stroke-width: 2; stroke-linejoin: round; }
+      .card { fill: #142237; stroke: #57789c; stroke-width: 1.6; }
+      .heading { font-size: 26px; font-weight: 600; }
+      .note { font-size: 19px; fill: #b5c7de; }
+    </style>
+  </defs>
+  <rect width="880" height="462" rx="18" fill="#101926"/>
+  <g id="owner">
+    <path d="M296 38 H404 M476 38 H584" stroke="#e5bd7d" stroke-width="1.6"/>
+    <text x="440" y="50" style="fill:#ffda9b;font-size:34px;font-weight:600">我</text>
+  </g>
+  <g id="agents">
+    <path class="line" d="M440 65 V81 M131 101 V81 H749 V101 M337 81 V101 M543 81 V101"/>
+    <g font-weight="600">
+      <text x="131" y="132">Claude Code</text>
+      <text x="337" y="132">Codex</text>
+      <text x="543" y="132">omp</text>
+      <text x="749" y="132">DSH</text>
+    </g>
+    <path class="line" d="M131 148 V168 H749 V148 M337 148 V168 M543 148 V168 M440 168 V191"/>
+  </g>
+  <g id="shared-skill">
+    <rect x="254" y="191" width="372" height="64" rx="14" class="card"/>
+    <text x="440" y="232" class="heading" style="fill:#ffda9b">共享 Brain Skill</text>
+    <path class="line" d="M440 255 V278 H230 V303"/>
+    <path class="line" d="M440 278 H650 V303" stroke-dasharray="7 6"/>
+  </g>
+  <g id="personal">
+    <rect x="37" y="303" width="386" height="129" rx="16" class="card"/>
+    <text x="230" y="343" class="heading" style="fill:#8de8d3">个人知识库</text>
+    <text x="230" y="379">长期认知与个人经验</text>
+    <text x="230" y="410" class="note">跟随本人使用</text>
+  </g>
+  <g id="project">
+    <rect x="457" y="303" width="386" height="129" rx="16" class="card"/>
+    <text x="650" y="343" class="heading" style="fill:#9fd5ff">当前责任范围</text>
+    <text x="650" y="379">公司和项目的原始资料</text>
+    <text x="650" y="410" class="note">项目独立绑定后可用</text>
+  </g>
+</svg>

@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="796" viewBox="0 0 880 796"
+     role="img" aria-labelledby="title desc" lang="zh-CN">
+  <title id="title">日常经历如何改变下一次判断</title>
+  <desc id="desc">我与 Agent 交互时，当前情境和长期经历共同参与判断。组织执行后，分别复盘外部结果与自己的变化，修正认知和方法，影响下一次选择。这是希望长期验证的学习过程。</desc>
+  <defs>
+    <style>
+      text { font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
+             font-size: 23px; text-anchor: middle; fill: #f0f5fc; }
+      .line { fill: none; stroke: #93a9c6; stroke-width: 2; stroke-linejoin: round; }
+      .card { fill: #142237; stroke: #57789c; stroke-width: 1.6; }
+      .label { font-size: 25px; font-weight: 600; }
+      .feedback { fill: none; stroke: #8de8d3; stroke-width: 2.5; stroke-linejoin: round; }
+    </style>
+  </defs>
+  <rect width="880" height="796" rx="18" fill="#101926"/>
+  <g id="daily">
+    <path d="M296 38 H404 M476 38 H584" stroke="#e5bd7d" stroke-width="1.6"/>
+    <text x="440" y="50" style="fill:#ffda9b;font-size:34px;font-weight:600">我</text>
+    <path class="line" d="M440 65 V86"/>
+    <text x="440" y="115" class="label">日常与 Agent 交互</text>
+    <path class="line" d="M440 129 V147 M250 168 V147 H630 V168"/>
+  </g>
+  <g id="context">
+    <rect x="105" y="168" width="290" height="61" rx="14" class="card"/>
+    <rect x="485" y="168" width="290" height="61" rx="14" class="card"/>
+    <text x="250" y="207" style="fill:#9fd5ff">当前情境</text>
+    <text x="630" y="207" style="fill:#8de8d3">长期经历</text>
+    <path class="line" d="M250 229 V250 H630 V229 M440 250 V270"/>
+    <path fill="#93a9c6" d="M433 263 H447 L440 275 Z"/>
+  </g>
+  <g id="action">
+    <rect x="218" y="277" width="444" height="140" rx="16" class="card"/>
+    <text x="440" y="314">理解与主动联想</text>
+    <text x="440" y="356" class="label" style="fill:#ffda9b">判断 · 取舍 · 决定</text>
+    <text x="440" y="395">组织与执行</text>
+    <path class="line" d="M440 417 V445"/>
+    <path fill="#93a9c6" d="M433 437 H447 L440 449 Z"/>
+    <text x="440" y="479" class="label">现实结果</text>
+    <path class="line" d="M440 494 V511 M250 533 V511 H630 V533"/>
+  </g>
+  <g id="reflection">
+    <rect x="105" y="533" width="290" height="102" rx="16" class="card"/>
+    <rect x="485" y="533" width="290" height="102" rx="16" class="card"/>
+    <text x="250" y="575">外部发生了什么</text>
+    <text x="250" y="611" style="fill:#9fd5ff">ΔWorld</text>
+    <text x="630" y="575">我改变了什么</text>
+    <text x="630" y="611" style="fill:#8de8d3">ΔSelf</text>
+    <path class="line" d="M250 635 V655 H630 V635 M440 655 V677"/>
+    <path fill="#93a9c6" d="M433 670 H447 L440 682 Z"/>
+  </g>
+  <g id="learning">
+    <rect x="218" y="684" width="444" height="82" rx="16" fill="#123031" stroke="#509e94" stroke-width="1.6"/>
+    <text x="440" y="719" class="label" style="fill:#8de8d3">修正认知 · 提炼方法</text>
+    <text x="440" y="749" style="font-size:20px">影响下一次判断与行动</text>
+    <path class="feedback" d="M662 725 H800 Q826 725 826 699 V225 Q826 199 800 199 H779"/>
+    <path fill="#8de8d3" d="M790 192 V206 L777 199 Z"/>
+  </g>
+</svg>
