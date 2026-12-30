@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 560" width="880" height="560"
+     role="img" aria-labelledby="title desc" lang="zh-CN">
+  <title id="title">我的外脑</title>
+  <desc id="desc">我通过 Claude Code、Codex、omp 和 DSH 与外脑交互。外脑将记忆、认知、判断、方法、经验和行动联系起来，使用 GBrain 和 OpenViking 保存知识。</desc>
+  <defs>
+    <style>
+      text {
+        font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
+        text-anchor: middle;
+        fill: #f0f5fc;
+        font-size: 22px;
+      }
+      .heading { font-size: 28px; font-weight: 600; }
+      .label { font-size: 24px; font-weight: 600; }
+      .line { fill: none; stroke: #93a9c6; stroke-width: 2; stroke-linejoin: round; }
+      .gbrain { fill: #142f4b; stroke: #5189bd; }
+      .viking { fill: #123337; stroke: #418e84; }
+      .blue { fill: #9fd5ff; }
+      .teal { fill: #8de8d3; }
+    </style>
+  </defs>
+
+  <rect width="880" height="560" rx="18" fill="#101926"/>
+  <g id="owner">
+    <path d="M296 38 H404 M476 38 H584" stroke="#e5bd7d" stroke-width="1.6"/>
+    <text x="440" y="50" style="fill:#ffda9b;font-size:34px;font-weight:600">我</text>
+  </g>
+  <g id="agents">
+    <path class="line" d="M440 65 V80 M143 101 V80 H737 V101 M341 80 V101 M539 80 V101"/>
+    <g font-weight="600">
+      <text x="143" y="132">Claude Code</text>
+      <text x="341" y="132">Codex</text>
+      <text x="539" y="132">omp</text>
+      <text x="737" y="132">DSH</text>
+    </g>
+    <path class="line" d="M143 148 V169 H737 V148 M341 148 V169 M539 148 V169 M440 169 V191"/>
+    <text x="440" y="222">Skills　/　MCP　/　Hooks</text>
+    <path class="line" d="M440 238 V263"/>
+  </g>
+
+  <g id="external-brain">
+    <rect x="44" y="263" width="792" height="270" rx="18" fill="#142237" stroke="#57789c" stroke-width="1.6"/>
+    <text x="440" y="312" class="heading" style="fill:#ffda9b">外脑</text>
+
+    <g id="capabilities" class="label">
+      <text x="220" y="368">记忆</text>
+      <text x="440" y="368">认知</text>
+      <text x="660" y="368">判断</text>
+      <text x="220" y="418">方法</text>
+      <text x="440" y="418">经验</text>
+      <text x="660" y="418">行动</text>
+    </g>
+
+    <g id="knowledge">
+      <rect x="69" y="450" width="361" height="58" rx="12" class="gbrain"/>
+      <rect x="450" y="450" width="361" height="58" rx="12" class="viking"/>
+      <text x="249" y="487" class="label blue">GBrain</text>
+      <text x="631" y="487" class="label teal">OpenViking</text>
+    </g>
+  </g>
+</svg>

@@ -55,6 +55,7 @@ ramblings/
 - [个人超级大脑的整体架构](./04-讨论稿/个人超级大脑的整体架构.md) 从[架构图](./04-讨论稿/assets/personal-brain-architecture.svg)看统一入口下的认知、行动与演化，讨论怎样跨会话接续问题、从日常实践中发现长期方向。
 - [个人超级大脑的入口就在 Agent 里](./04-讨论稿/个人超级大脑与Agent生态.md) 比较 GBrain 与 OpenViking，讨论 Agent 作为交互入口和执行资源的两种身份。[查看架构图](./04-讨论稿/assets/agent-ecosystem.svg)
 - [超级知识库与智能运行层](./04-讨论稿/超级知识库与智能运行层.md) 用 GBrain 和 OpenViking 从两个维度保存知识，讨论不同 Agent 怎样共用一套规则，分开写入、按需联合读取。[查看架构图](./04-讨论稿/assets/agent-brain-runtime.svg)
+- [其实我是在做一个外脑](./04-讨论稿/其实我是在做一个外脑.md) 当我没想到要查时，外脑能否主动想起相关经验，让今天的新事实接上几个月前没想完的问题？[查看架构图](./04-讨论稿/assets/external-brain.svg)
 - [业务模型之外的组织实现与环境扩展](./04-讨论稿/业务模型之外的组织实现与环境扩展.md)：Organization、Realization、Ecosystem 等关联模型的边界草案。
 - [AI Native 生产系统讨论稿](<./04-讨论稿/AI Native生产系统讨论稿.md>)：从状态、上下文、Spec、Agent、Evidence、Evaluation 和 Memory 等角度讨论 AI Native 生产系统。
 - [Business-Realization 与 Org-Infra 边界](./04-讨论稿/Business-Realization与Org-Infra边界.md)：业务实现与组织运行底座的边界讨论。
