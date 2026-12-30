@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 1086" width="880" height="1086"
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 36 880 1050" width="880" height="1050"
      role="img" aria-labelledby="title desc" lang="zh-CN">
   <title id="title">个人超级大脑与 Agent 生态</title>
-  <desc id="desc">我可以从 Claude Code、Codex、omp 或 DSH 表达意图。通过工具、事件和技能接续工作。
+  <desc id="desc">我平时与 Claude Code、Codex、omp 或 DSH 交互。通过工具、事件和技能接续工作。
   全局指挥结合记忆、上下文和实践反馈做取舍。人和获准的 Agent 在甲公司、乙公司、个人成长和
-  家庭生活中执行。实线表示意图和委托，虚线表示证据和修正。各入口的实际接入能力需要单独验证。</desc>
+  家庭生活中执行。各入口的实际接入能力需要单独验证。</desc>
   <defs>
     <style>
       text {
@@ -30,11 +30,10 @@
     </marker>
   </defs>
 
-  <rect width="880" height="1086" rx="18" fill="#101926"/>
+  <rect y="36" width="880" height="1050" rx="18" fill="#101926"/>
   <g id="owner">
-    <path d="M296 40 H404 M476 40 H584" stroke="#e5bd7d" stroke-width="1.6"/>
-    <text x="440" y="51" style="fill:#ffda9b;font-size:34px;font-weight:600">我</text>
-    <text x="440" y="87">表达意图，决定方向与重要承诺</text>
+    <path d="M296 76 H404 M476 76 H584" stroke="#e5bd7d" stroke-width="1.6"/>
+    <text x="440" y="87" style="fill:#ffda9b;font-size:34px;font-weight:600">我</text>
     <path class="flow" d="M426 101 V132"/>
     <path class="feedback" d="M454 133 V102"/>
   </g>
