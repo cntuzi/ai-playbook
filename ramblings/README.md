@@ -53,6 +53,7 @@ ramblings/
 
 - [从横纵时间到个人超级大脑](./04-讨论稿/从横纵时间到个人超级大脑.md) 从一段机动时间的分配出发，讨论条块关系、跨组织的元能力，以及怎样用行动结果修正判断。
 - [个人超级大脑的整体架构](./04-讨论稿/个人超级大脑的整体架构.md) 从[架构图](./04-讨论稿/assets/personal-brain-architecture.svg)看统一入口下的认知、行动与演化，讨论怎样跨会话接续问题、从日常实践中发现长期方向。
+- [个人超级大脑的入口就在 Agent 里](./04-讨论稿/个人超级大脑与Agent生态.md) 用同一次续约看 [Agent 的两种身份](./04-讨论稿/assets/agent-ecosystem.svg)，比较 GBrain 与 OpenViking 如何接续记忆、准备上下文，以及哪些责任仍需人来确认。
 - [业务模型之外的组织实现与环境扩展](./04-讨论稿/业务模型之外的组织实现与环境扩展.md)：Organization、Realization、Ecosystem 等关联模型的边界草案。
 - [AI Native 生产系统讨论稿](<./04-讨论稿/AI Native生产系统讨论稿.md>)：从状态、上下文、Spec、Agent、Evidence、Evaluation 和 Memory 等角度讨论 AI Native 生产系统。
 - [Business-Realization 与 Org-Infra 边界](./04-讨论稿/Business-Realization与Org-Infra边界.md)：业务实现与组织运行底座的边界讨论。
