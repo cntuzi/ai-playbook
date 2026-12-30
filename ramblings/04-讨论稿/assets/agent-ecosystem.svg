@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 36 880 1050" width="880" height="1050"
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 892" width="880" height="892"
      role="img" aria-labelledby="title desc" lang="zh-CN">
-  <title id="title">个人超级大脑与 Agent 生态</title>
-  <desc id="desc">我平时与 Claude Code、Codex、omp 或 DSH 交互。通过工具、事件和技能接续工作。
-  全局指挥结合记忆、上下文和实践反馈做取舍。人和获准的 Agent 在甲公司、乙公司、个人成长和
-  家庭生活中执行。各入口的实际接入能力需要单独验证。</desc>
+  <title id="title">超级大脑</title>
+  <desc id="desc">我日常与 Claude Code、Codex、omp、DSH 等 Agent 交互。
+  通过 MCP、CLI、Hooks、Skills 连接超级大脑。超级大脑包括全局指挥、认知与记忆、
+  上下文与能力、自主演化。Agent 组织与执行覆盖甲公司、乙公司、个人成长和家庭生活。</desc>
   <defs>
     <style>
       text {
@@ -12,91 +12,68 @@
         fill: #f0f5fc;
         font-size: 22px;
       }
-      .heading { font-size: 26px; font-weight: 600; }
-      .muted { fill: #becfe1; font-size: 20px; }
-      .label { fill: #ffda9b; font-size: 20px; font-weight: 600; }
-      .col { font-size: 23px; font-weight: 600; }
-      .flow, .feedback { stroke-width: 2.5; fill: none; stroke-linejoin: round; }
-      .flow { stroke: #c2d3e5; marker-end: url(#forward); }
-      .feedback { stroke: #8dddc9; stroke-dasharray: 7 6; marker-end: url(#back); }
-      .rule { fill: none; stroke: #425977; stroke-width: 1.5; }
-      .panel { fill: #192a40; stroke: #476587; stroke-width: 1.5; }
+      .heading { font-size: 28px; font-weight: 600; }
+      .label { font-size: 24px; font-weight: 600; }
+      .line { fill: none; stroke: #93a9c6; stroke-width: 2; stroke-linejoin: round; }
     </style>
-    <marker id="forward" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse">
-      <path d="M0 0 L10 5 0 10 Z" fill="#c2d3e5"/>
-    </marker>
-    <marker id="back" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse">
-      <path d="M0 0 L10 5 0 10 Z" fill="#8dddc9"/>
-    </marker>
   </defs>
 
-  <rect y="36" width="880" height="1050" rx="18" fill="#101926"/>
+  <rect width="880" height="892" rx="18" fill="#101926"/>
   <g id="owner">
-    <path d="M296 76 H404 M476 76 H584" stroke="#e5bd7d" stroke-width="1.6"/>
-    <text x="440" y="87" style="fill:#ffda9b;font-size:34px;font-weight:600">我</text>
-    <path class="flow" d="M426 101 V132"/>
-    <path class="feedback" d="M454 133 V102"/>
+    <path d="M296 38 H404 M476 38 H584" stroke="#e5bd7d" stroke-width="1.6"/>
+    <text x="440" y="50" style="fill:#ffda9b;font-size:34px;font-weight:600">我</text>
   </g>
-  <g id="agent-entry">
-    <rect class="panel" x="44" y="137" width="792" height="110" rx="15"/>
-    <text x="440" y="174" class="label">Agent 作为交互入口</text>
-    <path class="rule" d="M242 190 V227 M440 190 V227 M638 190 V227"/>
-    <g class="clients" font-weight="600">
-      <text x="143" y="217">Claude Code</text>
-      <text x="341" y="217">Codex</text>
-      <text x="539" y="217">omp</text>
-      <text x="737" y="217">DSH</text>
+  <g id="agents">
+    <path class="line" d="M440 65 V80 M143 101 V80 H737 V101 M341 80 V101 M539 80 V101"/>
+    <g font-weight="600">
+      <text x="143" y="132">Claude Code</text>
+      <text x="341" y="132">Codex</text>
+      <text x="539" y="132">omp</text>
+      <text x="737" y="132">DSH</text>
     </g>
-    <path class="flow" d="M230 248 V318"/>
-    <path class="feedback" d="M650 319 V249"/>
-    <text x="440" y="291" class="muted">MCP　 /　 CLI　 /　 Hooks　 /　 Skills</text>
+    <text x="816" y="132">…</text>
+    <path class="line" d="M143 148 V169 H737 V148 M341 148 V169 M539 148 V169 M440 169 V191"/>
+    <text x="440" y="222">MCP　/　CLI　/　Hooks　/　Skills</text>
+    <path class="line" d="M440 238 V263"/>
   </g>
+
   <g id="brain">
-    <rect x="44" y="323" width="792" height="388" rx="18" fill="#142237" stroke="#57789c" stroke-width="1.6"/>
-    <text x="440" y="365" class="heading">个人超级大脑</text>
-    <text x="440" y="399" class="muted">全局指挥　·　方向、目标、承诺、优先级</text>
-    <text x="440" y="430" class="muted">资源与权限　·　取舍、调度与监督</text>
+    <rect x="44" y="263" width="792" height="452" rx="18" fill="#142237" stroke="#57789c" stroke-width="1.6"/>
+    <text x="440" y="306" class="heading">超级大脑</text>
+    <g id="direction">
+      <text x="440" y="353" class="label" style="fill:#ffda9b">全局指挥</text>
+      <text x="440" y="390">方向 · 目标 · 承诺 · 优先级</text>
+      <text x="440" y="423">权限 · 资源 · 调度 · 监督</text>
+    </g>
     <g id="knowledge">
-      <rect x="69" y="456" width="361" height="142" rx="12" fill="#142f4b" stroke="#5189bd"/>
-      <text x="249" y="493" class="col" style="fill:#9fd5ff">认知与记忆</text>
-      <text x="249" y="532">事实与关系 · 历史判断</text>
-      <text x="249" y="568" class="muted">什么证据改变了决定？</text>
+      <rect x="69" y="450" width="361" height="164" rx="12" fill="#142f4b" stroke="#5189bd"/>
+      <text x="249" y="487" class="label" style="fill:#9fd5ff">认知与记忆</text>
+      <text x="249" y="526">事实与关系</text>
+      <text x="249" y="559">历史与判断</text>
+      <text x="249" y="592">证据与修正</text>
     </g>
     <g id="capability">
-      <rect x="450" y="456" width="361" height="142" rx="12" fill="#123337" stroke="#418e84"/>
-      <text x="631" y="493" class="col" style="fill:#8de8d3">上下文与能力</text>
-      <text x="631" y="532">知识与资料 · 技能与经验</text>
-      <text x="631" y="568" class="muted">这次该查什么、怎么做？</text>
+      <rect x="450" y="450" width="361" height="164" rx="12" fill="#123337" stroke="#418e84"/>
+      <text x="631" y="487" class="label" style="fill:#8de8d3">上下文与能力</text>
+      <text x="631" y="526">知识与资料</text>
+      <text x="631" y="559">Skills</text>
+      <text x="631" y="592">方法与经验</text>
     </g>
-    <rect x="69" y="617" width="742" height="72" rx="12" fill="#2b2442" stroke="#866cb8"/>
-    <text x="205" y="661" class="col" style="fill:#d8c2ff">自主演化</text>
-    <path d="M310 634 V672" stroke="#685689" stroke-width="1.5"/>
-    <text x="555" y="661">发现问题 → 提出假设 → 试验 → 反馈</text>
-  </g>
-  <g id="assignment">
-    <path class="flow" d="M230 712 V772"/>
-    <text x="335" y="749" class="muted">按授权委托</text>
-    <path class="feedback" d="M650 773 V714"/>
-    <text x="551" y="749" class="muted">按证据修正</text>
-    <rect class="panel" x="44" y="777" width="792" height="102" rx="15"/>
-    <text x="440" y="815" class="label">Agent 作为执行者，与人分工</text>
-    <text x="440" y="853">接单　→　执行　→　交付证据　→　核实结果</text>
-    <path class="flow" d="M426 881 V923"/>
-    <path class="feedback" d="M454 924 V882"/>
-  </g>
-  <g id="responsibility">
-    <rect class="panel" x="44" y="928" width="792" height="101" rx="15"/>
-    <path class="rule" d="M242 947 V1011 M440 947 V1011 M638 947 V1011"/>
-    <g font-weight="600">
-      <text x="143" y="969">甲公司</text>
-      <text x="341" y="969">乙公司</text>
-      <text x="539" y="969">个人成长</text>
-      <text x="737" y="969">家庭生活</text>
+    <g id="evolution">
+      <rect x="69" y="633" width="742" height="61" rx="12" fill="#2b2442" stroke="#866cb8"/>
+      <text x="219" y="672" class="label" style="fill:#d8c2ff">自主演化</text>
+      <path d="M345 647 V680" stroke="#685689" stroke-width="1.5"/>
+      <text x="567" y="672">发现 · 假设 · 试验 · 反馈</text>
     </g>
-    <text x="143" y="1004" class="muted">交付与续约</text>
-    <text x="341" y="1004" class="muted">经营与试点</text>
-    <text x="539" y="1004" class="muted">学习与研究</text>
-    <text x="737" y="1004" class="muted">约定与陪伴</text>
   </g>
-  <text x="440" y="1067" class="muted">各范围保留原始资料与授权，全局只使用获准的摘要和约束</text>
+
+  <g id="execution">
+    <path class="line" d="M440 716 V743"/>
+    <text x="440" y="777" class="label">Agent 组织与执行</text>
+    <path class="line" d="M440 793 V808 M143 827 V808 H737 V827 M341 808 V827 M539 808 V827"/>
+    <text x="143" y="858">甲公司</text>
+    <text x="341" y="858">乙公司</text>
+    <text x="539" y="858">个人成长</text>
+    <text x="737" y="858">家庭生活</text>
+  </g>
 </svg>
