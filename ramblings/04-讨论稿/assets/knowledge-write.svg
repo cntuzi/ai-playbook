@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 293" width="880" height="293"
+     role="img" aria-labelledby="title desc" lang="zh-CN">
+  <title id="title">一次交互的两种记录</title>
+  <desc id="desc">Agent 在一次交互后理解与提炼。认知发生了什么变化，记在 GBrain。产生了什么可复用资产，留在 OpenViking。</desc>
+  <defs>
+    <style>
+      text {
+        font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
+        text-anchor: middle;
+        fill: #f0f5fc;
+        font-size: 22px;
+      }
+      .heading { font-size: 28px; font-weight: 600; }
+      .label { font-size: 24px; font-weight: 600; }
+      .line { fill: none; stroke: #93a9c6; stroke-width: 2; stroke-linejoin: round; }
+      .gbrain { fill: #142f4b; stroke: #5189bd; }
+      .viking { fill: #123337; stroke: #418e84; }
+      .blue { fill: #9fd5ff; }
+      .teal { fill: #8de8d3; }
+    </style>
+  </defs>
+
+  <rect width="880" height="293" rx="18" fill="#101926"/>
+  <g id="interaction">
+    <text x="440" y="45" class="heading">一次 Agent 交互</text>
+    <path class="line" d="M440 60 V81"/>
+    <text x="440" y="112" class="label" style="fill:#ffda9b">理解与提炼</text>
+    <path class="line" d="M440 128 V148 M239 168 V148 H641 V168"/>
+  </g>
+
+  <g id="write">
+    <rect x="49" y="168" width="380" height="98" rx="12" class="gbrain"/>
+    <text x="239" y="207">认知发生了什么变化</text>
+    <text x="239" y="245" class="label blue">GBrain</text>
+    <rect x="451" y="168" width="380" height="98" rx="12" class="viking"/>
+    <text x="641" y="207">产生了什么可复用资产</text>
+    <text x="641" y="245" class="label teal">OpenViking</text>
+  </g>
+</svg>

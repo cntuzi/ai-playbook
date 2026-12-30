@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 666" width="880" height="666"
+     role="img" aria-labelledby="title desc" lang="zh-CN">
+  <title id="title">个人超级知识库</title>
+  <desc id="desc">我使用不同的 Agent，通过 MCP、CLI 和 Skills 取用一个知识库。GBrain 组织实体、关系、事实、决策和演进，OpenViking 组织资源、上下文、记忆、Skills 和经验。</desc>
+  <defs>
+    <style>
+      text {
+        font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
+        text-anchor: middle;
+        fill: #f0f5fc;
+        font-size: 22px;
+      }
+      .heading { font-size: 28px; font-weight: 600; }
+      .label { font-size: 24px; font-weight: 600; }
+      .line { fill: none; stroke: #93a9c6; stroke-width: 2; stroke-linejoin: round; }
+      .gbrain { fill: #142f4b; stroke: #5189bd; }
+      .viking { fill: #123337; stroke: #418e84; }
+      .blue { fill: #9fd5ff; }
+      .teal { fill: #8de8d3; }
+    </style>
+  </defs>
+
+  <rect width="880" height="666" rx="18" fill="#101926"/>
+  <g id="owner">
+    <path d="M296 38 H404 M476 38 H584" stroke="#e5bd7d" stroke-width="1.6"/>
+    <text x="440" y="50" style="fill:#ffda9b;font-size:34px;font-weight:600">我</text>
+  </g>
+  <g id="agents">
+    <path class="line" d="M440 65 V80 M143 101 V80 H737 V101 M341 80 V101 M539 80 V101"/>
+    <g font-weight="600">
+      <text x="143" y="132">Claude Code</text>
+      <text x="341" y="132">Codex</text>
+      <text x="539" y="132">omp</text>
+      <text x="737" y="132">DSH</text>
+    </g>
+    <text x="816" y="132">…</text>
+    <path class="line" d="M143 148 V169 H737 V148 M341 148 V169 M539 148 V169 M440 169 V191"/>
+    <text x="440" y="222">MCP　/　CLI　/　Skills</text>
+    <path class="line" d="M440 238 V263"/>
+  </g>
+
+  <g id="knowledge">
+    <rect x="44" y="263" width="792" height="376" rx="18" fill="#142237" stroke="#57789c" stroke-width="1.6"/>
+    <text x="440" y="309" class="heading">个人超级知识库</text>
+    <g id="gbrain">
+      <rect x="69" y="334" width="361" height="280" rx="12" class="gbrain"/>
+      <text x="249" y="376" class="label blue">GBrain</text>
+      <path d="M98 395 H401" stroke="#5189bd"/>
+      <text x="249" y="431">实体</text>
+      <text x="249" y="471">关系</text>
+      <text x="249" y="511">事实</text>
+      <text x="249" y="551">决策</text>
+      <text x="249" y="591">演进</text>
+    </g>
+    <g id="openviking">
+      <rect x="450" y="334" width="361" height="280" rx="12" class="viking"/>
+      <text x="631" y="376" class="label teal">OpenViking</text>
+      <path d="M479 395 H782" stroke="#418e84"/>
+      <text x="631" y="431">资源</text>
+      <text x="631" y="471">上下文</text>
+      <text x="631" y="511">记忆</text>
+      <text x="631" y="551">Skills</text>
+      <text x="631" y="591">经验</text>
+    </g>
+  </g>
+</svg>
