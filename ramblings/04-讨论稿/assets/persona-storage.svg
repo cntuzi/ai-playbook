@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 538" width="880" height="538"
+     role="img" aria-labelledby="title desc" lang="zh-CN">
+  <title id="title">Persona 的存储与检索路径</title>
+  <desc id="desc">Agent 根据 Brain Skill 调用 Persona CLI。GBrain 保存 Markdown 页面，OpenViking 保存 Resource 文件。日常检索、状态计算和关联规则由 Go 代码实现。</desc>
+  <defs>
+    <style>
+      text {
+        font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
+        font-size: 22px;
+        text-anchor: middle;
+        fill: #f0f5fc;
+      }
+      .heading { font-size: 28px; font-weight: 600; }
+      .label { font-size: 24px; font-weight: 600; }
+      .line { fill: none; stroke: #93a9c6; stroke-width: 2; stroke-linejoin: round; }
+      .panel { fill: #142237; stroke: #57789c; stroke-width: 1.6; }
+    </style>
+  </defs>
+
+  <rect width="880" height="538" rx="18" fill="#101926"/>
+  <g id="entry">
+    <text x="440" y="45" class="heading" style="fill:#ffda9b">Agent</text>
+    <path class="line" d="M440 59 V79"/>
+    <text x="440" y="108" class="label">Brain Skill</text>
+    <path class="line" d="M440 122 V144"/>
+    <rect x="247" y="144" width="386" height="54" rx="12" class="panel"/>
+    <text x="440" y="180" class="label">Persona CLI</text>
+  </g>
+  <g id="stores">
+    <path class="line" d="M440 198 V220 M238 242 V220 H642 V242"/>
+    <rect x="49" y="242" width="378" height="98" rx="12" fill="#142f4b" stroke="#5189bd"/>
+    <text x="238" y="281" class="label" style="fill:#9fd5ff">GBrain</text>
+    <text x="238" y="319">Markdown 页面</text>
+    <rect x="453" y="242" width="378" height="98" rx="12" fill="#123337" stroke="#418e84"/>
+    <text x="642" y="281" class="label" style="fill:#8de8d3">OpenViking</text>
+    <text x="642" y="319">Resource 文件</text>
+    <path class="line" d="M238 340 V362 H642 V340 M440 362 V384"/>
+  </g>
+  <g id="go">
+    <rect x="49" y="384" width="782" height="128" rx="16" class="panel"/>
+    <text x="440" y="420">Go 自建检索逻辑</text>
+    <text x="440" y="456">Go 自建状态计算</text>
+    <text x="440" y="492">Go 自建关联规则</text>
+  </g>
+</svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 384" width="880" height="384"
+     role="img" aria-labelledby="title desc" lang="zh-CN">
+  <title id="title">Persona 当前的工作区绑定</title>
+  <desc id="desc">我使用 Agent 时，Persona 依据当前工作目录的初始化状态决定能否读取这个项目的知识库。</desc>
+  <defs>
+    <style>
+      text {
+        font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
+        font-size: 22px;
+        text-anchor: middle;
+        fill: #f0f5fc;
+      }
+      .heading { font-size: 28px; font-weight: 600; }
+      .label { font-size: 24px; font-weight: 600; }
+      .line { fill: none; stroke: #93a9c6; stroke-width: 2; stroke-linejoin: round; }
+      .panel { fill: #142237; stroke: #57789c; stroke-width: 1.6; }
+    </style>
+  </defs>
+
+  <rect width="880" height="384" rx="18" fill="#101926"/>
+  <g id="owner">
+    <path d="M296 38 H404 M476 38 H584" stroke="#e5bd7d" stroke-width="1.6"/>
+    <text x="440" y="50" style="fill:#ffda9b;font-size:34px;font-weight:600">我</text>
+  </g>
+  <g id="agent">
+    <path class="line" d="M440 65 V85"/>
+    <text x="440" y="115" class="label">Agent</text>
+    <path class="line" d="M440 130 V153"/>
+  </g>
+  <g id="workspace">
+    <rect x="144" y="153" width="592" height="116" rx="16" class="panel"/>
+    <text x="440" y="195" class="heading">当前工作目录</text>
+    <path class="line" d="M440 209 V226"/>
+    <text x="440" y="253" style="fill:#ffda9b">是否初始化 Persona</text>
+  </g>
+  <g id="knowledge">
+    <path class="line" d="M440 269 V296"/>
+    <rect x="144" y="296" width="592" height="60" rx="13" fill="#142f4b" stroke="#5189bd"/>
+    <text x="440" y="335" class="label" style="fill:#9fd5ff">当前项目的知识库</text>
+  </g>
+</svg>

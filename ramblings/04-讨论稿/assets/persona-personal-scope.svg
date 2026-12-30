@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 579" width="880" height="579"
+     role="img" aria-labelledby="title desc" lang="zh-CN">
+  <title id="title">以个人为中心的外脑与各责任范围</title>
+  <desc id="desc">我通过四种日常 Agent 使用个人外脑。个人层保存长期认知、方法和经验，统筹全局目标、承诺与资源。甲、乙公司各自有多个项目，个人成长和家庭生活也在考虑范围内。</desc>
+  <defs>
+    <style>
+      text {
+        font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
+        font-size: 22px;
+        text-anchor: middle;
+        fill: #f0f5fc;
+      }
+      .heading { font-size: 28px; font-weight: 600; }
+      .label { font-size: 24px; font-weight: 600; }
+      .line { fill: none; stroke: #93a9c6; stroke-width: 2; stroke-linejoin: round; }
+      .panel { fill: #142237; stroke: #57789c; stroke-width: 1.6; }
+    </style>
+  </defs>
+
+  <rect width="880" height="579" rx="18" fill="#101926"/>
+  <g id="owner">
+    <path d="M296 38 H404 M476 38 H584" stroke="#e5bd7d" stroke-width="1.6"/>
+    <text x="440" y="50" style="fill:#ffda9b;font-size:34px;font-weight:600">我</text>
+  </g>
+  <g id="agents">
+    <path class="line" d="M440 65 V80 M131 100 V80 H749 V100 M337 80 V100 M543 80 V100"/>
+    <g font-weight="600">
+      <text x="131" y="132">Claude Code</text>
+      <text x="337" y="132">Codex</text>
+      <text x="543" y="132">omp</text>
+      <text x="749" y="132">DSH</text>
+    </g>
+    <path class="line" d="M131 148 V169 H749 V148 M337 148 V169 M543 148 V169 M440 169 V192"/>
+  </g>
+  <g id="personal">
+    <rect x="44" y="192" width="792" height="211" rx="18" class="panel"/>
+    <text x="440" y="237" class="heading" style="fill:#ffda9b">个人外脑</text>
+    <path d="M111 256 H769" stroke="#57789c"/>
+    <text x="440" y="293">个人长期认知与知识资产</text>
+    <text x="440" y="335">跨场景的方法与经验积累</text>
+    <text x="440" y="377">全局目标、承诺与资源取舍</text>
+  </g>
+  <g id="scopes">
+    <path class="line" d="M440 403 V430 M131 451 V430 H749 V451 M337 430 V451 M543 430 V451"/>
+    <text x="131" y="485" class="label" style="fill:#9fd5ff">甲公司</text>
+    <text x="337" y="485" class="label" style="fill:#9fd5ff">乙公司</text>
+    <text x="543" y="485" class="label" style="fill:#8de8d3">个人成长</text>
+    <text x="749" y="485" class="label" style="fill:#8de8d3">家庭生活</text>
+    <path class="line" d="M131 498 V519 M337 498 V519"/>
+    <text x="131" y="550">多个项目</text>
+    <text x="337" y="550">多个项目</text>
+  </g>
+</svg>
