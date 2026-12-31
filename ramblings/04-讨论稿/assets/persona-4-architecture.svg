@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="660" viewBox="0 0 880 660"
+     role="img" aria-labelledby="title desc" lang="zh-CN">
+  <title id="title">Persona 4.0.0 的职责分工</title>
+  <desc id="desc">我日常使用的 Agent 通过共享 Brain Skill、Hooks、MCP 和 CLI 调用 Persona。Agent 理解和权衡，Persona 核对关系、时间、权限和证据。GBrain 与 OpenViking 分别保存认知和资料。图中入口表示架构定位，各宿主的实测范围见正文。</desc>
+  <defs>
+    <style>
+      text { font-family: "PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;
+             font-size: 22px; text-anchor: middle; fill: #f0f5fc; }
+      .heading { font-weight: 600; font-size: 26px; fill: #ffda9b; }
+      .line { stroke: #93a9c6; stroke-width: 2; fill: none; stroke-linejoin: round; }
+      .panel { fill: #142237; stroke: #57789c; stroke-width: 1.7; }
+      .note { font-size: 19px; fill: #bacee6; }
+    </style>
+  </defs>
+  <rect width="880" height="660" rx="18" fill="#101926"/>
+  <g id="daily">
+    <path d="M290 38 H404 M476 38 H590" fill="none" stroke="#e5bd7d" stroke-width="1.6"/>
+    <text class="heading" x="440" y="50" style="font-size:34px">我</text>
+    <path class="line" d="M440 65 V89"/>
+    <rect class="panel" x="36" y="89" width="808" height="125" rx="16"/>
+    <text class="heading" x="440" y="127">日常使用的 Agent</text>
+    <path d="M240 151 V192 M440 151 V192 M640 151 V192" stroke="#405d80" stroke-width="1.5"/>
+    <g style="font-weight:600">
+      <text x="138" y="179">Claude Code</text>
+      <text x="340" y="179">Codex</text>
+      <text x="540" y="179">omp</text>
+      <text x="742" y="179">DSH</text>
+    </g>
+  </g>
+  <g id="shared">
+    <path class="line" d="M440 214 V240 M440 282 V308"/>
+    <text x="440" y="268" style="fill:#bdcee5">Brain Skill　/　Hooks　/　MCP　/　CLI</text>
+    <rect class="panel" x="118" y="308" width="644" height="107" rx="16"/>
+    <text class="heading" x="440" y="350">Persona</text>
+    <text x="440" y="390">核对关系、时间、权限和证据</text>
+    <path class="line" d="M440 415 V450 M230 483 V450 H650 V483"/>
+  </g>
+  <g id="knowledge">
+    <rect x="36" y="483" width="388" height="110" rx="16" fill="#132a42" stroke="#537fa8" stroke-width="1.7"/>
+    <text class="heading" x="230" y="527" style="fill:#9fd5ff">GBrain</text>
+    <text x="230" y="568">长期事实、判断与关系</text>
+    <rect x="456" y="483" width="388" height="110" rx="16" fill="#123031" stroke="#509e94" stroke-width="1.7"/>
+    <text class="heading" x="650" y="527" style="fill:#8de8d3">OpenViking</text>
+    <text x="650" y="568">资料、方法与上下文</text>
+  </g>
+  <text class="note" x="440" y="632">各宿主的实际接入和验证范围见第七节</text>
+</svg>

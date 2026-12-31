@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="710" viewBox="0 0 880 710"
+     role="img" aria-labelledby="title desc" lang="zh-CN">
+  <title id="title">供电事实受到质疑后，哪些判断仍在使用它</title>
+  <desc id="desc">场馆反馈确认错厅，明确质疑三相电源的记录。Persona 4.0.0 能追溯演示决定、接线方法和对客户确认的行动。决定和方法仍有效，行动仍显示已核验。应该暂停并核对实际展厅的供电。</desc>
+  <defs>
+    <style>
+      text { font-family: "PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;
+             font-size: 22px; text-anchor: middle; fill: #f0f5fc; }
+      .heading { font-weight: 600; font-size: 25px; }
+      .note { font-size: 19px; fill: #bdcee5; }
+      .tag { font-size: 20px; font-weight: 600; fill: #9fd5ff; }
+      .warning { fill: #ffb49b; }
+      .line { stroke: #93a9c6; stroke-width: 2; fill: none; stroke-linejoin: round; }
+      .panel { fill: #142237; stroke: #57789c; stroke-width: 1.7; }
+    </style>
+  </defs>
+  <rect width="880" height="710" rx="18" fill="#101926"/>
+  <text x="440" y="49" class="heading" style="fill:#ffda9b">供电确认错了展厅，还能答应客户吗？</text>
+  <g id="challenge">
+    <rect x="38" y="86" width="344" height="119" rx="15" fill="#352327" stroke="#b27668" stroke-width="1.7"/>
+    <text x="210" y="121" class="tag warning">新反证</text>
+    <text x="210" y="157">核对的是另一间展厅</text>
+    <text x="210" y="186" class="note">本厅只有普通插座</text>
+    <path d="M382 150 H488" fill="none" stroke="#ffb49b" stroke-width="2.5"/>
+    <path d="M484 143 L497 150 L484 157 Z" fill="#ffb49b"/>
+    <text x="440" y="135" class="note warning">质疑</text>
+    <rect class="panel" x="498" y="86" width="344" height="119" rx="15"/>
+    <text x="670" y="121" class="tag">场馆事实</text>
+    <text x="670" y="157">展厅具备三相电源</text>
+    <text x="670" y="186" class="note warning">仍为当前有效</text>
+  </g>
+  <g id="dependencies">
+    <path class="line" d="M670 205 V264 M670 237 H210 V264 M210 395 V443"/>
+    <path d="M203 260 H217 L210 272 Z M663 260 H677 L670 272 Z M203 439 H217 L210 451 Z" fill="#93a9c6"/>
+    <rect class="panel" x="38" y="273" width="344" height="122" rx="15"/>
+    <text x="210" y="309" class="tag">决定</text>
+    <text x="210" y="344">照常现场演示</text>
+    <text x="210" y="376" class="note warning">仍为当前有效</text>
+    <rect class="panel" x="498" y="273" width="344" height="122" rx="15"/>
+    <text x="670" y="309" class="tag">方法</text>
+    <text x="670" y="344">原定设备接线方案</text>
+    <text x="670" y="376" class="note warning">仍能检索到，未提示争议</text>
+    <rect class="panel" x="38" y="452" width="344" height="122" rx="15"/>
+    <text x="210" y="488" class="tag">行动</text>
+    <text x="210" y="523">向客户确认演示可执行</text>
+    <text x="210" y="555" class="note warning">仍显示已核验、可以结项</text>
+    <path class="line" d="M498 513 H393"/>
+    <path d="M397 506 V520 L384 513 Z" fill="#93a9c6"/>
+    <rect x="498" y="452" width="344" height="122" rx="15" fill="#123031" stroke="#509e94" stroke-width="1.7"/>
+    <text x="670" y="488" class="tag" style="fill:#8de8d3">已有凭据</text>
+    <text x="670" y="523">自检通过，场地已预订</text>
+    <text x="670" y="555" class="note">两项都无法证实本厅供电</text>
+  </g>
+  <path d="M38 610 H842" stroke="#405d80" stroke-width="1.5"/>
+  <text class="note" x="440" y="643">以上为 Persona 4.0.0 隔离实验的观察结果</text>
+  <text class="heading" x="440" y="681" style="fill:#ffda9b">应保留自检与预订凭据，暂停承诺，复核现场供电。</text>
+</svg>
